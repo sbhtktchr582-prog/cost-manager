@@ -1,0 +1,200 @@
+/* General page design */
+body {
+    font-family: Assistant, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+/* Header design */
+header {
+    background-color: #1f2937;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Main layout */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Card style for each section */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin-top: 0;
+    color: #1f2937;
+}
+
+h3 {
+    color: #374151;
+}
+
+form div,
+section div {
+    margin-bottom: 12px;
+}
+
+/* Form fields */
+label {
+    display: inline-block;
+    width: 120px;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 8px;
+    width: 220px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.dollar-sign {
+    display: inline-block;
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: 8px;
+}
+
+#sum {
+    width: 220px;
+}
+
+/* Remove number input arrows */
+input[type="number"] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Buttons */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Clear button */
+#clear-expenses-button {
+    background-color: #dc2626;
+    margin-top: 15px;
+}
+
+#clear-expenses-button:hover {
+    background-color: #b91c1c;
+}
+
+/* Expenses table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #e5e7eb;
+    color: #111827;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+/* Report sections */
+#monthly-total {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+#yearly-summary {
+    line-height: 1.8;
+}
+
+/* Charts */
+canvas {
+    display: block;
+    margin-top: 15px;
+    max-width: 100%;
+}
+
+/* Mobile support */
+@media (max-width: 700px) {
+    main {
+        width: 95%;
+    }
+
+    label {
+        display: block;
+        width: auto;
+        margin-bottom: 5px;
+    }
+
+    input,
+    select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #sum {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .dollar-sign {
+        display: inline-block;
+        margin-left: 8px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+    }
+}
